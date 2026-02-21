@@ -1,0 +1,22 @@
+{
+  "name": "6633003121-cedt-playwright-2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/growywl/6633003121-CEDT-PLAYWRIGHT-2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/growywl/6633003121-CEDT-PLAYWRIGHT-2026/issues"
+  },
+  "homepage": "https://github.com/growywl/6633003121-CEDT-PLAYWRIGHT-2026#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0"
+  }
+}
